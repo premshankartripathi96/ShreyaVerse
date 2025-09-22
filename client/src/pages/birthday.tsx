@@ -1,3 +1,4 @@
+import { useState } from "react";
 import FloatingHearts from "@/components/floating-hearts";
 import HeroSection from "@/components/hero-section";
 import CountdownTimer from "@/components/countdown-timer";
@@ -6,13 +7,20 @@ import MemoryGallery from "@/components/memory-gallery";
 import CelebrationQuotes from "@/components/celebration-quotes";
 import BirthdayWishes from "@/components/birthday-wishes";
 import ConfettiAnimation from "@/components/confetti-animation";
+import GiftBoxOverlay from "@/components/gift-box-overlay";
 import { Heart, Cake, Gift, Star } from "lucide-react";
 
 export default function BirthdayPage() {
+  const [showOverlay, setShowOverlay] = useState(true);
+
   return (
     <div className="overflow-x-hidden" data-testid="birthday-page">
-      {/* Confetti Animation */}
-      <ConfettiAnimation />
+      {/* Gift Box Overlay - Shows first before everything else */}
+      {showOverlay && (
+        <GiftBoxOverlay onComplete={() => setShowOverlay(false)} />
+      )}
+      {/* Confetti Animation - Only after overlay is dismissed */}
+      {!showOverlay && <ConfettiAnimation />}
       
       {/* Floating Hearts Animation */}
       <FloatingHearts />
