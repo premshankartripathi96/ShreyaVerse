@@ -4,6 +4,7 @@ import CountdownTimer from "@/components/countdown-timer";
 import HeartfeltMessages from "@/components/heartfelt-messages";
 import MemoryGallery from "@/components/memory-gallery";
 import CelebrationQuotes from "@/components/celebration-quotes";
+import BirthdayWishes from "@/components/birthday-wishes";
 import { Heart, Cake, Gift, Star } from "lucide-react";
 
 export default function BirthdayPage() {
@@ -26,6 +27,9 @@ export default function BirthdayPage() {
 
       {/* Celebration Quotes */}
       <CelebrationQuotes />
+
+      {/* Birthday Wishes Collection */}
+      <BirthdayWishes />
 
       {/* Footer */}
       <footer className="py-16 px-4 bg-gradient-to-r from-romantic-hotpink to-romantic-deeppink text-white" data-testid="birthday-footer">
