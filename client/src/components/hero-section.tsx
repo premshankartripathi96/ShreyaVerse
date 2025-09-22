@@ -16,11 +16,12 @@ export default function HeroSection() {
           {/* Circular image frame for Shreya */}
           <div className="flex justify-center mb-6">
             <div className="relative">
-              <div className="w-32 h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 rounded-full overflow-hidden border-4 border-romantic-hotpink shadow-lg">
+              <div className="w-32 h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 rounded-full overflow-hidden border-4 border-romantic-hotpink shadow-lg bg-gradient-to-br from-romantic-lightpink to-romantic-hotpink">
                 <img 
-                  src="https://images.unsplash.com/photo-1494790108755-2616b612b589?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                  alt="Shreya" 
+                  src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='80' fill='%23f8f9fa' stroke='%23ec407a' stroke-width='2'/%3E%3Ctext x='100' y='110' text-anchor='middle' fill='%23ec407a' font-size='16' font-family='Arial'%3EAdd Shreya's%3C/text%3E%3Ctext x='100' y='130' text-anchor='middle' fill='%23ec407a' font-size='16' font-family='Arial'%3EPhoto Here%3C/text%3E%3C/svg%3E" 
+                  alt="Shreya's Photo - Replace this dummy image" 
                   className="w-full h-full object-cover"
+                  data-testid="img-shreya-placeholder"
                 />
               </div>
               <div className="absolute inset-0 rounded-full border-2 border-white/30 shadow-inner"></div>
