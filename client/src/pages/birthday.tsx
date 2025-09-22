@@ -5,11 +5,15 @@ import HeartfeltMessages from "@/components/heartfelt-messages";
 import MemoryGallery from "@/components/memory-gallery";
 import CelebrationQuotes from "@/components/celebration-quotes";
 import BirthdayWishes from "@/components/birthday-wishes";
+import ConfettiAnimation from "@/components/confetti-animation";
 import { Heart, Cake, Gift, Star } from "lucide-react";
 
 export default function BirthdayPage() {
   return (
     <div className="overflow-x-hidden" data-testid="birthday-page">
+      {/* Confetti Animation */}
+      <ConfettiAnimation />
+      
       {/* Floating Hearts Animation */}
       <FloatingHearts />
 
